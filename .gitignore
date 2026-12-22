@@ -1,4 +1,4 @@
-# 2019 January 26
+# 2026 December 3
 # https://github.com/bevry/base
 
 # System Files
@@ -14,6 +14,15 @@
 .c9/
 .vscode/
 
+# Yarn Files
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
+.pnp/
+
 # Private Files
 .env
 .idea
@@ -24,14 +33,22 @@ build/
 bower_components/
 node_modules/
 .next/
-.pnp/
-.pnp.js
+
+# Agent State
+.crush/
+.zcode/
+.codewhale/
+.kilo/
+
+# -------------------------------------
+# CDN Inclusions, Git Exclusions
 
 # Build Outputs
 **/out.*
 **/*.out.*
 **/out/
 **/output/
+*compiled*
 edition*/
 coffeejs/
 coffee/
@@ -42,3 +59,5 @@ docs/
 
 # =====================================
 # CUSTOM
+
+.now
